@@ -2,75 +2,54 @@
 
 **A procedural 3D runner built with Unity and C#.**
 
-Guide a customizable machine through gardens, living rooms and basements. Read the route, avoid moving obstacles, collect resources and unlock new machines and accessories.
+Guide a customizable machine through gardens, basements and living rooms. Avoid obstacles, collect resources and unlock new machines and accessories.
 
-![Path Machines — the game's main menu and garden environment](Media/Screenshots/main-menu.png)
+**Unity 2023.2.15f1 · C# · Windows x86_64 · Mouse, keyboard and gamepad**
 
-[Gameplay gallery](#gallery) · [Code highlights](#code-highlights) · [Architecture](Docs/Architecture.md) · [Source guide](Docs/SourceGuide.md) · [Credits](CREDITS.md)
+![Path Machines main menu](Media/Screenshots/main-menu.png)
 
-| Engine | Language | Platform | Rendering | Input |
-| --- | --- | --- | --- | --- |
-| Unity 2023.2.15f1 | C# | Windows x86_64 | Built-in Render Pipeline | Mouse, keyboard and gamepad |
+## Features
 
-## About this repository
+- Procedural routes with moving obstacles and increasing difficulty.
+- Unlockable machines, upgrades and appearance customization.
+- Local progression, achievements and challenges.
+- Localized menus with live 3D machine previews.
 
-This is the source-code portfolio of **[Moffefe](https://github.com/Moffefe)**. It presents the game's original gameplay, presentation and editor code alongside captures from the working game.
-
-The repository is intended for code review. It is not a complete Unity project: scenes, prefabs, serialized data, art assets and third-party implementations are omitted. The published code retains its real dependencies and original paths under `Source/Assets/`. There is no standalone build or installation procedure for this snapshot.
-
-## My work
-
-The focus of this portfolio is programming and integration:
-
-- **Procedural gameplay:** connected route segments, difficulty and speed curves, obstacle placement and recycling around the player.
-- **Content lifetime:** Addressables startup and location loading, pooled instances, preloading and explicit cleanup when changing environments.
-- **Progression:** run results, resource rewards, machine purchases, customization, achievements and local account persistence.
-- **Desktop UI:** animated panels, contextual input, keyboard/gamepad navigation, localized labels and live 3D machine previews.
-- **Rendering and tools:** environment profiles, planar reflections, atmosphere and surface effects, plus editor tools for preparing reusable content.
-
-The visual presentation combines project-specific implementation with external models, effects, fonts and generated artwork. [Credits and scope](CREDITS.md) distinguish those contributions from the published code.
-
-## Gallery
-
-These are unretouched 1920 × 1080 captures from the Unity Game view. The menu is shown above; the following frames cover gameplay and the machine interface.
+## Screenshots
 
 | Garden | Basement |
 | --- | --- |
-| ![A machine following the garden route](Media/Screenshots/garden.png) | ![Basement gameplay with lighting and reflective surfaces](Media/Screenshots/basement.png) |
-| A bright outdoor route with environmental obstacles. | An enclosed route with a different lighting and material treatment. |
+| ![Garden gameplay](Media/Screenshots/garden.png) | ![Basement gameplay](Media/Screenshots/basement.png) |
 
-| Living room | Machine collection |
+| Living room | Machines |
 | --- | --- |
-| ![Gameplay through the living room](Media/Screenshots/living-room.png) | ![Machine selection with live 3D preview and collection cards](Media/Screenshots/machines.png) |
-| Indoor scenery, furniture and a changing route. | Reusable UI, collection browsing and a rendered machine preview. |
+| ![Living room gameplay](Media/Screenshots/living-room.png) | ![Machine selection](Media/Screenshots/machines.png) |
 
-![Machine customization with appearance and equipment options](Media/Screenshots/customization.png)
+<details>
+<summary>Machine customization</summary>
 
-*Machine customization: a dedicated panel for appearance and equipment, sharing the collection's preview and navigation systems.*
+![Machine customization](Media/Screenshots/customization.png)
 
-## Code highlights
+</details>
 
-Start with one of these paths rather than browsing every file:
+## Code
 
-| Area | What to look for | Entry points |
-| --- | --- | --- |
-| Procedural route | Building connected segments, retaining a window around the player and returning old content to pools | [DynamicRoad](Source/Assets/Prefabs/NonVisual/DynamicRoad/DynamicRoad.cs), [LevelPlanner](Source/Assets/Prefabs/NonVisual/DynamicRoad/LevelPlanner.cs) |
-| Pool ownership | A separate lease for each use of a pooled object prevents a late return from releasing its next use | [SpawnLink](Source/Assets/Prefabs/NonVisual/PoolController/SpawnLink.cs), [PoolController](Source/Assets/Prefabs/NonVisual/PoolController/PoolController.cs) |
-| Startup and loading | A small built-in splash loads Addressable startup content before the game scene and location groups | [SplashStartup](Source/Assets/Prefabs/NonVisual/GameController/SplashStartup.cs), [GameController](Source/Assets/Prefabs/NonVisual/GameController/GameController.cs) |
-| Run settlement | Separate guards for finishing a run, claiming its prize and committing account statistics | [RunSessionController](Source/Assets/Prefabs/NonVisual/RunSession/RunSessionController.cs), [RunSessionSO](Source/Assets/Prefabs/NonVisual/RunSession/RunSessionSO.cs) |
-| Input and UI | Gameplay action gating, resetting held input, contextual back/pause handling and device-aware prompts | [PlayerInputReceiver](Source/Assets/InputSystemSettings/PlayerInputReceiver.cs), [MenuInputReceiver](Source/Assets/InputSystemSettings/MenuInputReceiver.cs) |
-| Machine presentation | Collection state, pooled models, preview placement and an independent 3D render target | [AvatarPickPanel](Source/Assets/Prefabs/UIPanels/AvatarPickPanel/AvatarPickPanel.cs), [UI3DRender](Source/Assets/Prefabs/UIControls/UI3DRender/UI3DRender.cs) |
+The game's original gameplay, UI, rendering and editor code is in [Source/Assets](Source/Assets). Scenes, prefabs, artwork and third-party libraries are not included, so this is not a complete, runnable Unity project.
 
-For the reasoning behind these systems, see the [architecture notes](Docs/Architecture.md). The [source guide](Docs/SourceGuide.md) maps the remaining folders, including custom shaders and editor tools.
+| System | Main classes |
+| --- | --- |
+| Route generation | [DynamicRoad](Source/Assets/Prefabs/NonVisual/DynamicRoad/DynamicRoad.cs), [LevelPlanner](Source/Assets/Prefabs/NonVisual/DynamicRoad/LevelPlanner.cs) |
+| Pooling and loading | [PoolController](Source/Assets/Prefabs/NonVisual/PoolController/PoolController.cs), [SplashStartup](Source/Assets/Prefabs/NonVisual/GameController/SplashStartup.cs) |
+| Progression and saves | [RunSessionController](Source/Assets/Prefabs/NonVisual/RunSession/RunSessionController.cs), [Account](Source/Assets/Prefabs/NonVisual/Account/Account.cs) |
+| Input and UI | [PlayerInputReceiver](Source/Assets/InputSystemSettings/PlayerInputReceiver.cs), [AvatarPickPanel](Source/Assets/Prefabs/UIPanels/AvatarPickPanel/AvatarPickPanel.cs) |
+| Rendering | [VisualEnvironmentController](Source/Assets/Prefabs/NonVisual/CameraController/VisualEnvironmentController.cs), [PlanarReflections](Source/Assets/Prefabs/NonVisual/CameraController/PlanarReflections.cs) |
 
-## Technology and scope
+[Architecture](Docs/Architecture.md) · [Source guide](Docs/SourceGuide.md)
 
-The working game uses Unity Addressables, the Input System, Localization and uGUI/TextMesh Pro. SOAP provides ScriptableObject variables and events; Lean Pool supplies the underlying object pools; DOTween drives transitions; Beautify participates in the final image treatment. Their implementations are not distributed here.
+## Technology
 
-This snapshot was prepared on **29 November 2026**. It includes **347 original source files** selected from the working project. A [source manifest](Docs/source-manifest.json) records their paths and SHA-256 hashes.
+Built-in Render Pipeline, Addressables, Input System, Localization, uGUI/TextMesh Pro, SOAP, Lean Pool, DOTween and Beautify.
 
-The game is under active development. This repository presents a curated snapshot; development takes place in the full Unity project.
+Developed by [Moffefe](https://github.com/Moffefe). The game is in active development.
 
-## Rights
-
-The original source is shared for portfolio review with all rights reserved; no open-source license is granted. Screenshots show the game as a whole and include material owned by its respective creators. See [LICENSE](LICENSE) and [CREDITS.md](CREDITS.md).
+[Credits](CREDITS.md) · [License](LICENSE)
