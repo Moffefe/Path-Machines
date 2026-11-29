@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement to the game or repository.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would this improve?
+      description: Describe the problem or use case.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested change
+      description: Explain the desired behavior. Add examples or alternatives if useful.
+    validations:
+      required: true

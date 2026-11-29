@@ -2,6 +2,8 @@
 
 **A procedural 3D runner built with Unity and C#.**
 
+[![Repository checks](https://github.com/Moffefe/Path-Machines/actions/workflows/repository-checks.yml/badge.svg?branch=main)](https://github.com/Moffefe/Path-Machines/actions/workflows/repository-checks.yml)
+
 Guide a customizable machine through gardens, basements and living rooms. Avoid obstacles, collect resources and unlock new machines and accessories.
 
 **Unity 2023.2.15f1 · C# · Windows x86_64 · Mouse, keyboard and gamepad**
@@ -52,4 +54,4 @@ Built-in Render Pipeline, Addressables, Input System, Localization, uGUI/TextMes
 
 Developed by [Moffefe](https://github.com/Moffefe). The game is in active development.
 
-[Credits](CREDITS.md) · [License](LICENSE)
+[Contributing](CONTRIBUTING.md) · [Credits](CREDITS.md) · [License](LICENSE)

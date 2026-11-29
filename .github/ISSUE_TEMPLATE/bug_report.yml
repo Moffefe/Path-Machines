@@ -1,0 +1,36 @@
+name: Bug report
+description: Report a problem in the game, source code or documentation.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check existing issues first. For sensitive reports, follow the [security policy](https://github.com/Moffefe/Path-Machines/blob/main/SECURITY.md).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Game behavior
+        - Source code
+        - Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the actual and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps or affected files
+      description: Include reproduction steps or the relevant file and line. Screenshots can help.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Include the game version or source commit, if known.
