@@ -1,0 +1,1395 @@
+{
+  "source_revision": "48f3d6fe3a7333cf866fce35deba6d60125cbb1f",
+  "snapshot_date": "2026-11-29",
+  "source_file_count": 347,
+  "files": [
+    {
+      "path": "Source/Assets/Editor/AtlasReliefProfileStore.cs",
+      "sha256": "d58fc53108c7eb188d7f34279782bbda709d6749edd4d3bb08b1e35121c60b4c"
+    },
+    {
+      "path": "Source/Assets/Editor/AtlasReliefSynthesis.cs",
+      "sha256": "f91d84283293530b56f4bfdfa96c9f59586caee374f6bc596bda9c61e305beae"
+    },
+    {
+      "path": "Source/Assets/Editor/AtlasSurfaceMapPresets.cs",
+      "sha256": "c387af478b6a4c5631251bac736378e0fb8542746bbc377036a22d450307851b"
+    },
+    {
+      "path": "Source/Assets/Editor/AtlasSurfaceMaps.cs",
+      "sha256": "54032a5faa81911d6172bfdb7d5fedd49b8b0b570e038a9859841acf165ddf96"
+    },
+    {
+      "path": "Source/Assets/Editor/AtlasSurfaceMapsWindow.cs",
+      "sha256": "eae236849b79d06220a35d8fef1ba6156744385ba58cd75ce0be827905ef0995"
+    },
+    {
+      "path": "Source/Assets/Editor/BasementAtmosphereDetails.cs",
+      "sha256": "c8c9c492e4c78c60a95ffbb16b118354f0af1b0a01170b6d9f8026511808b261"
+    },
+    {
+      "path": "Source/Assets/Editor/BasementLightingComposition.cs",
+      "sha256": "7ea39436680f9c28f81f6c1877a1961faa5d732f99790fda3f4fd0520debd2ea"
+    },
+    {
+      "path": "Source/Assets/Editor/BasementPropSurfaceMaps.cs",
+      "sha256": "c12aed89e8cb75f3c21d9f1bb04400a10cdd5680492e2051ab28dd30f3852dc1"
+    },
+    {
+      "path": "Source/Assets/Editor/BasementSurfaceMaps.cs",
+      "sha256": "d19f4f2309303e5ea33db7be590d1544fc8bb42a19d694b18ac207a7bd8f653d"
+    },
+    {
+      "path": "Source/Assets/Editor/GardenBackgroundComposition.cs",
+      "sha256": "4250ec2ef4d24844f56b5536d658646dc86e37dd41f81241b90bd29deb4693f5"
+    },
+    {
+      "path": "Source/Assets/Editor/GardenForegroundMaterials.cs",
+      "sha256": "85e375d6f80e93d6320f4476fba013686ae13f82d18c33c2a67072233a1e5c37"
+    },
+    {
+      "path": "Source/Assets/Editor/GardenLightingComposition.cs",
+      "sha256": "1a07c70bc85604bcb262b499eadf8429262b08fc935525f1a7eb1c79635c2da7"
+    },
+    {
+      "path": "Source/Assets/Editor/GardenReflectionComposition.cs",
+      "sha256": "2fea79366585f19b6e20a079b4c6825e897ed7faed1d3e8b91c0ca1971b20bb0"
+    },
+    {
+      "path": "Source/Assets/Editor/GardenWaterComposition.cs",
+      "sha256": "4ccd16947361c0a8fca7cd5911ffc5e63c391bd448c4086453ab8d938a034f6d"
+    },
+    {
+      "path": "Source/Assets/Editor/MachinePreviewBaker.cs",
+      "sha256": "078b64ae3576a880efca485961f1df4c11a9c65ed809384407e3f4bfdfe0188c"
+    },
+    {
+      "path": "Source/Assets/Editor/PcbSettingsControlsEditor.cs",
+      "sha256": "5c9bc3ff2418131060d470306f19f38eec1ca88e5d85a93e62c111102adcd05b"
+    },
+    {
+      "path": "Source/Assets/Graphics/Atmosphere/BackdropSurface.shader",
+      "sha256": "837c44f0f801dd77e89f64b99574cf0a8072f52efa3dfe26e12d0cef565797ec"
+    },
+    {
+      "path": "Source/Assets/Graphics/Atmosphere/GardenDepthBackdrop.cs",
+      "sha256": "d9ada8bb263b64852102ba9b7ae7764e2df0ee6fa836630f8f72b336570507a1"
+    },
+    {
+      "path": "Source/Assets/Graphics/Atmosphere/GroundMistWisps.shader",
+      "sha256": "ac7583e4c49a16c656308b2dba9e879e956a6ecbacbb4c94b5646a9587db2ced"
+    },
+    {
+      "path": "Source/Assets/Graphics/Atmosphere/LocalGroundMist.cs",
+      "sha256": "5331cd6f59c23042f433c375da79fde9c3f7f541f82240a9d7e4b2d0f3301318"
+    },
+    {
+      "path": "Source/Assets/Graphics/Atmosphere/LocalGroundMist.shader",
+      "sha256": "42f2f510aaf20d9acf03a6235856d8cd8191004f9d1dacce8f3d670ef743c7cc"
+    },
+    {
+      "path": "Source/Assets/Graphics/BasementLighting/Atmosphere/BasementLightBeam.shader",
+      "sha256": "426898172e2361750cadb266ace5a88ba819c1b446edbee6f65af4ceb547c188"
+    },
+    {
+      "path": "Source/Assets/Graphics/BasementLighting/Atmosphere/BasementSoftParticle.shader",
+      "sha256": "40866adbb8ea7a8182316c85b82a6a8fa2328a62a3626ec1360bec6e615832de"
+    },
+    {
+      "path": "Source/Assets/Graphics/BasementLighting/Atmosphere/BasementWindowShafts.shader",
+      "sha256": "1600c745b2a209fb15128a539122400f82e0ca55f927e64ede1846ddccf41057"
+    },
+    {
+      "path": "Source/Assets/Graphics/BasementLighting/Background/BasementDepthBackdrop.cs",
+      "sha256": "6143f17ea95dbdfb0d4b8f161b0dfa22350d4ee73048cb1cedc118c217864a1e"
+    },
+    {
+      "path": "Source/Assets/Graphics/BasementLighting/LowerHall/LowerHallMist.shader",
+      "sha256": "bb136cf7c3d4497ff8f70bc94d25892761b5e9ae9a72609ad0bd14f0b4ab5b5d"
+    },
+    {
+      "path": "Source/Assets/Graphics/BasementLighting/LowerHall/LowerHallSurface.shader",
+      "sha256": "454f106e3b497d24ffc7b01ed3ac1e336cd2918f36ae5125db26e5274f0f8179"
+    },
+    {
+      "path": "Source/Assets/Graphics/BasementLighting/Surfaces/BasementMatCap.shader",
+      "sha256": "8e6ecbd5ef24a0bfb9cd118e58edf60142592802753d5dbb9efa6881b2fd0b3f"
+    },
+    {
+      "path": "Source/Assets/Graphics/MenuLighting/MenuAtlasSurfaces.shader",
+      "sha256": "b2ecf0a19ca02dc98b917aa0dd14a027bc33dfc27ab077d3043c6171c2e248eb"
+    },
+    {
+      "path": "Source/Assets/Graphics/MenuLighting/MenuBackdrop.shader",
+      "sha256": "4a9bd06ea65a91a135e73ebf2a6016e6a248a5da79263962795dcf9bd7ae3d3a"
+    },
+    {
+      "path": "Source/Assets/Graphics/MenuLighting/MenuProjectedShadow.shader",
+      "sha256": "23b6a7bd5023983cbca3b26abc2bdddef2f2efee5dfe91afcb026ba0c298a648"
+    },
+    {
+      "path": "Source/Assets/Graphics/MenuLighting/MenuShadowMask.shader",
+      "sha256": "e7f70a32f99697b727facbf62798bf05ede430221a123bcfbb9a3dcc66ddf10a"
+    },
+    {
+      "path": "Source/Assets/Graphics/Rendering/WorldBlit.cginc",
+      "sha256": "260e6efecf7dd0bd09e4f80b48434e3303f7df0a355e74a836ce78971958e0ce"
+    },
+    {
+      "path": "Source/Assets/Graphics/SurfaceMaps/AtlasFloorSurfaces.shader",
+      "sha256": "b8433e05b171117c5a5742224af4cc3e143cc37afde0cfe63238324a11bb1f70"
+    },
+    {
+      "path": "Source/Assets/Graphics/SurfaceMaps/AtlasSurfaces.cginc",
+      "sha256": "f3c3c2779e764e664dc948beac6a46c3dc84c1f68f540668365d1bfa168ec552"
+    },
+    {
+      "path": "Source/Assets/Graphics/SurfaceMaps/AtlasSurfaces.shader",
+      "sha256": "b83250a4a809ddbd3bced8190b664d503b6789eea9722ebf7eb8168f793610a6"
+    },
+    {
+      "path": "Source/Assets/Graphics/SurfaceMaps/FlowingWater.shader",
+      "sha256": "e0122b63675aae29a9c24cdaf44c1539a266bffbdb8087e35545ece14e054396"
+    },
+    {
+      "path": "Source/Assets/Graphics/SurfaceMaps/FlowingWaterSurface.cs",
+      "sha256": "53dcb6d646bf1a7ecaaeb9f4f5417054bb7cd717dbe0aba3faad838f5da9e8e4"
+    },
+    {
+      "path": "Source/Assets/Graphics/SurfaceMaps/RiverFoam.shader",
+      "sha256": "516c7e4c5dd28d079509428cbcf39dc1792622fb48267e9ff423d71e3dde5318"
+    },
+    {
+      "path": "Source/Assets/Graphics/UI/RouteLab/MenuBackdropBlur.shader",
+      "sha256": "4d2fcbe8ba2a1db655436abcf9854b7ac6d9fffb3860e2988da17cd3b51de0fb"
+    },
+    {
+      "path": "Source/Assets/InputSystemSettings/InputDeviceReceiver.cs",
+      "sha256": "a61419014983ce2ef32f345252b7213d35d0a50f37f017fd226931c2829bcc01"
+    },
+    {
+      "path": "Source/Assets/InputSystemSettings/MenuInputReceiver.cs",
+      "sha256": "405e0287fdea88644ca09aebe0c5e6cccc5a635d2961e91425c500d83d378344"
+    },
+    {
+      "path": "Source/Assets/InputSystemSettings/PlayerInputReceiver.cs",
+      "sha256": "3a2fcf8ebbf583435bc2aaecfa265715190575efc50d65bcdd7c7db69b5cfd7f"
+    },
+    {
+      "path": "Source/Assets/InputSystemSettings/PlayerInputSO.cs",
+      "sha256": "4c4915b7d96a63e4f436f7665799ebd82d9ee9261e4a860e06c5bbdff9d9157f"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Account/Account.cs",
+      "sha256": "ed4eb7e3d080b62d9a9490227d45ac81b29464cc016419e0779e679c581687f2"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Account/AccountLoadRequest.cs",
+      "sha256": "cfbe29fd33f939f2a7cf595b6f9d5d2811e833c00597c83e446d41b53a3d9f7a"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Account/AccountStateSO.cs",
+      "sha256": "ff5a8b5d3a6cd77b1411c42a95ca1a073f6d9c787f679c8f2da23c1492d818ad"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Account/DataStore.cs",
+      "sha256": "89e012c87b433997ca5c4fc7c2f4f7cff5d4522ca243f34a25e08d8613d68c25"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Account/FileController.cs",
+      "sha256": "65855dd0642433522eb3a99b498b6d2a936b69facfa3b567d01bc8e86b1282fa"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Account/ProgressLog.cs",
+      "sha256": "2935d27ad4ece09bb21942892c7f5e3ff4ba008f9961ab84aae727bef1d23ce8"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Account/PurchaseController.cs",
+      "sha256": "21a87551475155a7a4d239e533e448e5aa786a132da98579e3e695a11a1a1d2d"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Account/PurchaseSO.cs",
+      "sha256": "9a8f67980c098e66d102eceac7cafabf05d8e6ebe6ba25d024e2ae615b104a6c"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Account/ScriptableEventAccountLoad.cs",
+      "sha256": "123365da155cada502047d24d7cf398410e4ac09c00b414b96926d1a19af13a2"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Account/ScriptableEventPurchase.cs",
+      "sha256": "46cb06af7351d1851a725dc4553e85b1ba59f2e874bfb6d7fd354474a2c4159b"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/AchievementManager/AchievementManager.cs",
+      "sha256": "f76f4a09a9c597f4e00765d4ca9ade12d289165040520c4c3b03b5de5f14c913"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/AchievementManager/AchievementStateSO.cs",
+      "sha256": "8f3949894c8b5383e9090f8b3fd749b8eee9cea7858b3ac8aa99a9bf787eacb3"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/BasementLightingAccent.cs",
+      "sha256": "b87c210f7b99a21c1c6d820a697ba2e1dd0926609c3934559a84617d4d46f016"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/CameraController.cs",
+      "sha256": "0b94b9a487004dddbb94c0c852fb2f389ca6d563783e79f40ea61f4766a0ec99"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/CameraStateSO.cs",
+      "sha256": "1213a6c1256f23e81ad9ec676c9b2839b1ffb7bc2b76873f5c46b3d2a74d6068"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/ContactSoftShadows.cs",
+      "sha256": "7934bd7fd5e115d2a424273477f11d238aa452c460defa7797067727be83104c"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/EmissiveHaloCapture.cs",
+      "sha256": "a1d67ab9fbe2ecbde62eaceb7e2ca909f6c429841c2cb9742a38a58f5dd5f125"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/EmissiveSpillLight.cs",
+      "sha256": "4a8b07401b453e07b85d5c723a9038a7d6f81c0f961cbc4586485357935cfde7"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/EnvironmentReflections.cs",
+      "sha256": "88085ddcd9dc56bbb788280b2b190a7285b208fd92c3bc4445b06f1c483b6686"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/GardenLampLight.cs",
+      "sha256": "3023735ce7e87196dc1e4e65de8403a6228cc01c44b4f9d846beb70c915c2e0c"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/MenuAvatarLighting.cs",
+      "sha256": "e07caded31dc05a5842c41d7c1047e02b7386f674c809ad62d4bbce118f5d756"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/PlanarReflectionSurface.cs",
+      "sha256": "9a8cfc713237ba94f8f35e2a5c2f00e4bce9e88ed7f059b55c352eda94465aac"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/PlanarReflections.cs",
+      "sha256": "2fef5c6a16cf6e2b3651c36ce65cb85a71fde1a79ced57a3e27d87da9bac8db2"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/ScriptableEventCameraFollow.cs",
+      "sha256": "484be8082541d178831caedf391cbf84c058f01979627cff02061705c8bc01d9"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/ScriptableEventCameraState.cs",
+      "sha256": "9a526722c87c5f5dec843bcc39faf9017db5934ba625c334aeaf9430e82841a6"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/VisualEnvironmentController.cs",
+      "sha256": "c20973c98ee4b94a4ab1752c93fda16f4e3d11c088f3dd8b40366d27bec73ccc"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/VisualEnvironmentModule.cs",
+      "sha256": "d468ca1d67410908a4dd21e6a81025b43ee29af46c4f1a2d22ff99cb806f274e"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/VisualEnvironmentProfile.cs",
+      "sha256": "cf7a70083fca61796373fb61ec8d4ecafd1e6f2e224230b639ad566385276f4d"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/WindowSunlight.cs",
+      "sha256": "1354978a331834dee1f3a809160490e262b04d39d482c19518efa04bfa7fecc3"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/WorldGeometryCapture.cs",
+      "sha256": "96e65322b5f48cf8f85dc5c938b1de26a9fb653b03f024ebf70b28a399dd70df"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/CameraController/WorldImageEffects.cs",
+      "sha256": "2546346295d600f23c479b238727776c0aca4a23336a407c5a574107915cffca"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Canvas/GamePauseController.cs",
+      "sha256": "1937d1ea78cdb4af88e883371e6f4ff91fb2cbb8ab8cb203e44f3adbef3972f9"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Canvas/GameUIPresenter.cs",
+      "sha256": "eb22b303d1b1dcd3bcaed9496df9466ae2db94a0f2cbe042b04e0b9d68976c49"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Canvas/MenuStateSO.cs",
+      "sha256": "a56787e169ed15be7b1036ed78a7fea512f1c665a48000a503c02974edd7370d"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Canvas/ScriptableEventPauseRequest.cs",
+      "sha256": "e2623fdffbd9e206a4315a7a7446a17a00a6b2ebe8e10090dab679f82c62c3c6"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/ChallengeManager/ChallengeHistory.cs",
+      "sha256": "2d4c96f5ecdd16dd54e0bb57aa652cf207e40745968e3e4e31aa9d53ac7d1aeb"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/ChallengeManager/ChallengeManager.cs",
+      "sha256": "a827005e688b7dfea5211a8089c3b326e6d06972bb9ad15499d98db5edac635e"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/ChallengeManager/ChallengeStateSO.cs",
+      "sha256": "c7d413611d1562783021430168dc4daa3e60a52be57dc97fd070a3199181e2e6"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/ChallengeManager/NetworkTime.cs",
+      "sha256": "929d2a742439c2ea4d00457dacdf103a0746505b5bf2e4e749e521fd1b303db9"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/ChallengeManager/NetworkTimeSO.cs",
+      "sha256": "6c49219d9a0a9fd538161e5cdb9c430719676c27df33668bbb3732e0b0026fa5"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/ChallengeManager/ScriptableEventChallenge.cs",
+      "sha256": "3fb61fc3f03e4d30f7aa62c9054a36d273ed6d1a65db74faf470df64d285c08b"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/DynamicRoad/DecorationSpawn.cs",
+      "sha256": "362562dd096dd19c1237e985556faa803f79d19a6e84f5d563e7f8fa1077bb70"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/DynamicRoad/DynamicRoad.cs",
+      "sha256": "64abe46ac35e82047b321c3d0413c0493f5ed46223065861bfb4d1ec1657b8ee"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/DynamicRoad/LevelPlanner.cs",
+      "sha256": "415e9e6650723c5ea5b16ecf47a31cecb7b12d8b25336be5764f705750609563"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/DynamicRoad/LevelPlannerHistory.cs",
+      "sha256": "847b39789a436249f181d70fd088ed5ca62062637b39a92be7e034624f91a41e"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/DynamicRoad/LevelPlannerSpeed.cs",
+      "sha256": "eb80bcf78389ea5b33b3fdcdde8f43c3a7a17dbf706eacc9b8fc0e538c12f870"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/DynamicRoad/Segment.cs",
+      "sha256": "5891414b93faa36b987be902d2666f6251cda3695569fb1711b3e81d2a432726"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/DynamicRoad/StartSegment.cs",
+      "sha256": "ec5bba7ca2404b1e9e7670848ee6a11948c6a44beb1138e35e945a77430f4152"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/DynamicRoad/Subsegment.cs",
+      "sha256": "9d280718d76d156ba62945c095be349bc3d4c1bf4ff9735fa9f0ba1f1d03e61b"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/GameController/GameController.cs",
+      "sha256": "130b43137ee1e8210e58177e830dba4c73b693a3d39f80ec897248c9b4456dac"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/GameController/GameFlowSO.cs",
+      "sha256": "ccf53a8778eeb02fc9d61b4e10343bc3d7b21a5cc9dc6499e08c56ce4958ab4b"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/GameController/ScriptableEventGameFlow.cs",
+      "sha256": "c891738aed54522a595d83cb4c46912e6071dbef753de3f2eb50052ca9f0fd56"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/GameController/ScriptableEventLevelRequest.cs",
+      "sha256": "de7481f3b2eefb9bf82a97925aff27e25216f4cc52c1149e56234d6123dfb22d"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/GameController/SplashStartup.cs",
+      "sha256": "f1cd571963758e1722a98e6cde110cb18ff6b5285294f4dd670f6aad8caf4299"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/GameController/StartupContentSO.cs",
+      "sha256": "af3731454cc2e57e7e5e078f065675777051fd3d071a9ede6fb2cda0da020104"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/GameSettings/GameSettingsController.cs",
+      "sha256": "6836d03f56412ffc047ddb596f1c8a183ab51f5850fff89dfd7824005631e470"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/GameSettings/GameSettingsSO.cs",
+      "sha256": "1178dc59ea4332dbf2e682cbf403f2b1c6c58f35e181c19994a659eff56195f2"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Achievement.cs",
+      "sha256": "bd856fee7a2b562fa560301695a33e2b52435f9e065e229b3bfe74bf6b97ae4f"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/AchievementLibrary.cs",
+      "sha256": "4db508bad39f6ed2829429d2ccf4f200b2cda5a46abaeac28585cbfd7addd8d1"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/AchievementArbiterBase.cs",
+      "sha256": "2316c51e55e54292f2fc0123bd1339d11c910c08bd8ca8542709453e7b2db740"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/AchievementArbiterSerial.cs",
+      "sha256": "3b41452eeb7b71b43a69fcb410f8941078d464c7c1e9667f157b7f87b06fe9fd"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UnlockAvatar/AchievementArbiterUnlockAvatar.cs",
+      "sha256": "cd57f5462a2c06ae0faa246f2279c7d5604faef04953206a94560346b3ec8c6b"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UnlockAvatar/UnlockAvatar_Any/UnlockAvatar_Any.cs",
+      "sha256": "587355b250ce8ec4290bcb99d0a4a07f597f8776c577619475d98048fee4775a"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UnlockAvatar/UnlockAvatar_BulbGang/UnlockAvatar_BulbGang.cs",
+      "sha256": "4ab97ac06dbfb0f791eb1fe66c78fd58cc3e7a7639042ce3d176a505724e278f"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UnlockAvatar/UnlockAvatar_Fancopter/UnlockAvatar_Fancopter.cs",
+      "sha256": "a80a40c3d356aa7144be506e6210970bcd3fb6bd700c71567df8024c44faa809"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UnlockAvatar/UnlockAvatar_Hairgator/UnlockAvatar_Hairgator.cs",
+      "sha256": "cd56b9f4be0611b30548207e82c0a7ef1dce4d21e6bdd9c70c475adc87b92217"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UnlockAvatar/UnlockAvatar_LampRadio/UnlockAvatar_LampRadio.cs",
+      "sha256": "a2ceb1f5a060d85ebd88dd00a3684fd06d27cfb1e8cf3cd4ef0b4944f9c75bd7"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UnlockAvatar/UnlockAvatar_RoundFridge/UnlockAvatar_RoundFridge.cs",
+      "sha256": "90a23485f74787caf4ae6148d75b2c28ccec58488ff19831b3e92cbb6dfd06b1"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UnlockUpgrade/AchievementArbiterUnlockUpgrade.cs",
+      "sha256": "5ed7adec631842d6ec2a12c5861dcc1f92915c871242c7c96c6d3c51097a7883"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UnlockUpgrade/UnlockUpgradeBody_X/UnlockUpgradeBody_X.cs",
+      "sha256": "0707004a48d0a651c79ede4964448796bac424a30a752553874edc359ee3f522"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UnlockUpgrade/UnlockUpgradeGlasses_X/UnlockUpgradeGlasses_X.cs",
+      "sha256": "5967a01fec426eff5e78fe3eba5e150f92fbe07964b6f51eabb7ec6a4f24e053"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UnlockUpgrade/UnlockUpgradeHat_X/UnlockUpgradeHat_X.cs",
+      "sha256": "14e80af69f311c2a3964b773ed10d8ca12b2e23a3459753a3d0214cbfe0f4b7c"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UnlockUpgrade/UnlockUpgradeMood_X/UnlockUpgradeMood_X.cs",
+      "sha256": "11f367ed39c937bfe86ee2083ac464fb957907c7a0e8c4a971475a3c5e865757"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UnlockUpgrade/UnlockUpgradePowerModule_X/UnlockUpgradePowerModule_X.cs",
+      "sha256": "4222afe6931148137bb4eba98325f4669bc9becf50403d8c7b5964ce023cf09c"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UpgradeAvatar/AchievementArbiterUpgradeAvatar.cs",
+      "sha256": "107dae24d278ed5f37293098d73dcd8072a07087616e6641e79a0a2a1e1ab593"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Avatar/UpgradeAvatar/UpgradeAvatarFully_X/UpgradeAvatarFully_X.cs",
+      "sha256": "be99c4196f621c178f70947b084d07e7bc5d4d42486cc66d8cc23c73824b942e"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Callendar/AchievementArbiterCallendarCollect.cs",
+      "sha256": "7a6ef426efbfd20638b4c7f41d83c5322eb39ce0ced487577ed47c667124c55c"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Callendar/CallendarCollect_X_Prize/CallendarCollect_X_Prize.cs",
+      "sha256": "ee774b8c58e013970c807009519e40c62dc87a7d56d7d2f42d056c03d5b42e63"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Collect/AchievementArbiterCollectEnergy.cs",
+      "sha256": "e92d7a6d344d1a3019e7d8b631de8f6e56b8ddd34327398199ca65579eb08b80"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Collect/AchievementArbiterCollectItem.cs",
+      "sha256": "afb342c34555b6cef3a51e97449e2d37e6ca8dd3820f703f120360bac9f9630a"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Collect/CollectAvocado_X_AllLevels_OneRun/CollectAvocado_X_AllLevels_OneRun.cs",
+      "sha256": "48898c8d112b28db31b5e09e4b56ddc140b7c910b811683eb2706f8b7d012438"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Collect/CollectCoconut_X_AllLevels_OneRun/CollectCoconut_X_AllLevels_OneRun.cs",
+      "sha256": "69a4247dceb7fc7001ef9df7b9afe589bba4c52ed3f40853739f47d0df3882d9"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Collect/CollectEnergy_X_AllLevels/CollectEnergy_X_AllLevels.cs",
+      "sha256": "2b4e9c60b44b0717cb3789336ec06076a26cf94e267a967092470e91909e389c"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Collect/CollectFruit_X_AllLevels/CollectFruit_X_AllLevels.cs",
+      "sha256": "305d30fa4bc7d9c58579ce2d7a9fba17380ab4ebb37f86aaef697b887204c7d8"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Collect/CollectLemon_X_AllLevels_OneRun/CollectLemon_X_AllLevels_OneRun.cs",
+      "sha256": "7b57b07100badf1d516b3f7eedd368c8e98d8f2c11bf5873a530b9ad0a029fe2"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Collect/CollectParts_X_AllLevels/CollectParts_X_AllLevels.cs",
+      "sha256": "464052fa96eee40462265e05d9b4f0477f5d527ede1550efce86721eb7f3ccce"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Distance/AchievementArbiterDistance.cs",
+      "sha256": "71f76f12607c836133f469d3e6d995dd73ef1e75610c03bface5b59bb1532a18"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Distance/Distance_X_AllLevels/Distance_X_AllLevels.cs",
+      "sha256": "32177db596c1056f6de8256b15bd59fabc047e1949c943aee88eacc3df6cd576"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Jump/AchievementArbiterJump.cs",
+      "sha256": "7f94766c4c5e22089a103a50710f164a630cae76d1d786b082867a8535a2bb87"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Jump/Jump_X_AllLevels/Jump_X_AllLevels.cs",
+      "sha256": "0baf7dc82ea32931122aa54ff6ff3e34ea9d1cd0585a19a81e0185014a0dde7f"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Ride/AchievementArbiterRide.cs",
+      "sha256": "f007ea36358842d2a8afea8d915e8cce20cf2bfa3f2a7aa870fc80b4e9e1900d"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Ride/Run_X_10k_AllLevels/Run_X_10k_AllLevels.cs",
+      "sha256": "b6660a519f27d0f48d4b86b6cd140c2f8360cd85aba0839e4b3c4262a43b84e4"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Ride/Run_X_2k_AllLevels/Run_X_2k_AllLevels.cs",
+      "sha256": "91533c5165459216795ddccb64cc58dd21d035ff466dacf8cf8799de61ddf5ef"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Ride/Run_X_5k_AllLevels/Run_X_5k_AllLevels.cs",
+      "sha256": "83d6adaceda1be40645566d67025d700dced5987d70eed205eb4acd076a7043e"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/General/Ride/Run_X_AllLevels/Run_X_AllLevels.cs",
+      "sha256": "0a3a82d7362d0861398c422eb005f467ff75f155254e5029ee867d6ba1524ab2"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Level/Dodge/AchievementArbiterDodge.cs",
+      "sha256": "bf5eb7db6973417d7b3c54498bbe3396a4d937ec16495c856fafdbd916905098"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Level/Dodge/DodgeBeartrap_X_Basement/DodgeBeartrap_X_Basement.cs",
+      "sha256": "9b5cc3e13cba82298594bbbc91efc50d3218c6c9731d49d3b085160c5965f067"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Level/Dodge/DodgeDog_Once_Garden/DodgeDog_Once_Garden.cs",
+      "sha256": "0cf740a6df0897406735bf55b984e6576712e76793a739898b8882321a2da99e"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Level/Dodge/DodgeLift_X_LivingRoom/DodgeLift_X_LivingRoom.cs",
+      "sha256": "c2de79163a4a8c9022d90c1792a6f14bda9baf213924e21f55bed25a16f1a9da"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Level/Dodge/DodgePigeon_Once_Garden/DodgePigeon_Once_Garden.cs",
+      "sha256": "87219e1ff54db59d97e5833269eeffe55612ba5e2ac7ad7c4bc643bd94e065c6"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Level/Dodge/DodgePunch_X_LivingRoom/DodgePunch_X_LivingRoom.cs",
+      "sha256": "3caa328466c38578d62ecb21ebb08b4adda71398398b2cc4f237792442e1d90c"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Level/Dodge/DodgeSpider_X_Basement/DodgeSpider_X_Basement.cs",
+      "sha256": "8a2d8ae645366a16651a9b4255e7ed470baf41d6b49b3cfaa500e6b677c7f9f3"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Level/Ride/Run_10k_Basement/Run_10k_Basement.cs",
+      "sha256": "35444bf8bb04069f85930e819c3ca8bf782c228fb43a098ebafbc63236bfe4c7"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Level/Ride/Run_10k_Garden/Run_10k_Garden.cs",
+      "sha256": "ac5c87990ab91c1baa8ae84736b8c752333b32cdecf62a572396d67e35a9ded6"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Achievement/Arbiters/Level/Ride/Run_10k_LivingRoom/Run_10k_LivingRoom.cs",
+      "sha256": "5ba007fd90f6f0fd54ce8fdf52698e70c42d836c87a0b73af4f76b0dda0697b1"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Avatar/Avatar.cs",
+      "sha256": "54bedc1fee1ec4ca76abdaaa1fb2250d899e054a62558cd082243f15f86ba171"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Avatar/AvatarLibrary.cs",
+      "sha256": "27c75a4e94392f4237f390a918fb1aa0727efbcdcbd5f2423a10083b10d93bdc"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/ArbiterBase.cs",
+      "sha256": "0b2622c735eeba440359b61fd05ffada1eac4ad8f768b87d038f9e9e5b6fcdbc"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/ArbiterCollect.cs",
+      "sha256": "d8eaa52f3262dabe5e84dd37765d3cf483631f9ec47cc9b31ec29ab43f67d768"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/ArbiterCollectOneRun.cs",
+      "sha256": "c8a0419f88952ee22936992cd9c5f55f6455aafb317aa886d9f6283bf403e0a2"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/ArbiterDodge.cs",
+      "sha256": "7ab1a6816cb5dbbcb95703a2e4d004324a1e8529b70292a31b285c22b28db442"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Collect/Collect_X_Banana/Collect_X_Banana.cs",
+      "sha256": "e81e834b1e318974958ede640a39804c2aca47a7ce4491352f75b1374840c814"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Collect/Collect_X_Coconut/Collect_X_Coconut.cs",
+      "sha256": "182167e734b440aa0dee0a4ac5680c88abf8396b18e9714ac188088e7eecb4a8"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Collect/Collect_X_Component_OneRun/Collect_X_Component_OneRun.cs",
+      "sha256": "cc79fc0c93cefbdf88623069525867819bb4c92c85a4f6ddac51963c7e2cf14a"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Collect/Collect_X_Fruits/Collect_X_Fruits.cs",
+      "sha256": "0c60f5c4f11c2f9c78e7da568a035907898623a6781f2d20a0cef221913865a8"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Collect/Collect_X_Kiwi/Collect_X_Kiwi.cs",
+      "sha256": "f03da4728bc6a741f25e1259b2bbc570d2ed93330d99b787d6a05f68b6f81927"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Collect/Collect_X_Lemon/Collect_X_Lemon.cs",
+      "sha256": "91a78b78e9dc0fb687e545c1c9709bfcb05eea4ec5ff3b5a9b39147e3fbdecc7"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Collect/Collect_X_PC_OneRun/Collect_X_PC_OneRun.cs",
+      "sha256": "d123b74339b6aae2f8d51e983e722bd60c8de4b161bece2e20edc0624a41f432"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Collect/Collect_X_Plant_OneRun/Collect_X_Plant_OneRun.cs",
+      "sha256": "4ac6c30c4e11de6e54c444310526637becc9378f920610ccb3babaaf8dfcb162"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Collect/Collect_X_Watermelon/Collect_X_Watermelon.cs",
+      "sha256": "c4a75ed78989d3ee899a4ee62909c7bf1d785afca83276749067e647825ce2b3"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Dodge/Dodge_X_BearTrap_OneRun/Dodge_X_BearTrap_OneRun.cs",
+      "sha256": "ac8e4470d45818d060055985244150aaca90ea01c54222c06cb4ceaa4ec0583e"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Dodge/Dodge_X_Destilator_OneRun/Dodge_X_Destilator_OneRun.cs",
+      "sha256": "a465e50e35b78b91d1a44d2bf8f67f0d4f4d6607dcdbfc23dd6b9babe4fac9d5"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Dodge/Dodge_X_Dog_OneRun/Dodge_X_Dog_OneRun.cs",
+      "sha256": "2cd647c2c6ae9e111ef6e78d888fcbaa109ec0fbf07f8a4dfc31a89d68e0bbc7"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Dodge/Dodge_X_Pigeon_OneRun/Dodge_X_Pigeon_OneRun.cs",
+      "sha256": "5561a7e7ffd78d97e64c5aee31c0894b6a69e133de9338fb111df3ab174e4eaf"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Dodge/Dodge_X_Spider_OneRun/Dodge_X_Spider_OneRun.cs",
+      "sha256": "8f57b3096f2b7534743b8870df810765a392d4c4c5320d4744ceb79ae4deb925"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Arbiters/Dodge/Dodge_X_SpikeTrap_OneRun/Dodge_X_SpikeTrap_OneRun.cs",
+      "sha256": "510a56910c57c659ce041b14c638b6f57e45863fff6331673cddbf212f5e22f2"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/Challenge.cs",
+      "sha256": "7dc102b53879bc5e7e54589680fc700afd637d80c050453c9a67e3502a8ae672"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Challenge/ChallengeLibrary.cs",
+      "sha256": "3a6f8fbf72c622e3519f74a5b35a2c04a3544618a2678100faba57c325a5d83d"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Color/ColorLibrary.cs",
+      "sha256": "c5e64602e4f56fa6e6c773f4f30d83d5bea43c06c88960c4cf556d0048219920"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Level/Level.cs",
+      "sha256": "f71800e442044b6e8162c8a664efcdd77ee74c4ff7c0bd944a0ba5da848ec811"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Level/LevelLibrary.cs",
+      "sha256": "fdf828c353b728c02dcf9725cfc7c5e0e82f84dc9dd633538df619a715129c1c"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Upgrade/Upgrade.cs",
+      "sha256": "1971ba485019fa2486625c949850d80b09f1a7f5981c493e64e9516648370758"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Libraries/Upgrade/UpgradeLibrary.cs",
+      "sha256": "5ccd6f663f9342b686e208dcd31ff6f7d22de654fca92fe1809ab8eebffca9b0"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Localization/LocalizationController.cs",
+      "sha256": "c394aeecfbc9d9dcfd670b03626a366c5065821210308f22c8bfe36856726936"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Localization/LocalizationSO.cs",
+      "sha256": "86d7590a4b4e7f1783222f891c195364dd0f4fdb65461732f5dce72e929290b3"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/MainLight/LightController.cs",
+      "sha256": "43f032a302d7ad09a9f814c77c69182a970b850729f58e4fdd1135bf9510dad7"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/PoolController/PoolCatalogSO.cs",
+      "sha256": "c28d2210929e332c364210c5e5d36e7f3f18e4fba2979eb39792af34fab11be0"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/PoolController/PoolContentAuthoring.cs",
+      "sha256": "80e8e6f52aec48a24e7073773b6c90a8a426f8278b877dc2e50518b0814e38ed"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/PoolController/PoolController.cs",
+      "sha256": "3a8a0bf553c9bf4b8b186f531f71b0dc877f321f4d06a3bf8bc2ef1243af28a7"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/PoolController/PoolPrefabGroupSO.cs",
+      "sha256": "1f2bdd6b936f29afaafd131c105330f22c1ce2991315efc65fd2628136eb5ec6"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/PoolController/SpawnLink.cs",
+      "sha256": "5d8c93d4db3fce47ec6bbeba412d9e3226b81eb45bfd0eb256cadcd92e1a2a5b"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Presentation/PresentationEffectController.cs",
+      "sha256": "98a83481279f6fb0f300108e3534eca1a6c83d7e43e9f518fef1fa894735373b"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Presentation/PresentationRequests.cs",
+      "sha256": "887df01d15c32552bd62c3bd7a8c840992c3f54684f146c70b39cdaf078c6d5a"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Presentation/PresentationSO.cs",
+      "sha256": "e796415f83c6376d7d0c4ed1fe191bb1caf5787bc5153b0465db425e9f9dd48b"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Presentation/ScriptableEventItemScore.cs",
+      "sha256": "e10d3eb6179cd687ab9f5119805c09c6338c8f490ec53012a52a0802688815a1"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Presentation/ScriptableEventRewardEffect.cs",
+      "sha256": "1c8ee0b31cdec7fe72c74135baa3f6a149211794f46cf67b9c3a1e99368ceab3"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Presentation/ScriptableEventSoundCue.cs",
+      "sha256": "750b75ca603b2f9b29db4d08d1e50ad376558a7903492cc14c1a55c34090f1d0"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Rewards/DailyRewardsController.cs",
+      "sha256": "3f1f1c5f9bb84a61b46f8dab1cfae1e83ced13b718e83015d15cd6c8a6aefb59"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Rewards/DailyRewardsSO.cs",
+      "sha256": "c2b9ac6bcf66244fc47e9f141192051fa8b43da83fbee53ed3860d3f3c8a5dcc"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Rewards/RewardGrant.cs",
+      "sha256": "649eae0e0561c720f2de0f43cf0ee5733b5dc5faf6113186b31ede22da3dd09e"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/Rewards/ScriptableEventRewardGrant.cs",
+      "sha256": "9376c9d97e339684325d032507e844b1d000ade68abc3dd1633b692a1e756b2d"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/RunSession/RunSessionController.cs",
+      "sha256": "84d9a3a34f33875b698c87ceab0c8354b784ef61efc9f09cd34ea9d9528016a6"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/RunSession/RunSessionSO.cs",
+      "sha256": "a10eb7164959eeeabf652ab2186d43f718dcb339ae544945113b9ded305d442b"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/RunSession/ScriptableEventItemCollected.cs",
+      "sha256": "e17a682b65f694836747c706474119069a0d86839b6cea6803a0cc79d0d47d09"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/UINavigationManager/ButtonNavigated.cs",
+      "sha256": "67a9707d9f7267830edc7378e66d05222da2bfe0720a4ba0f051fc61c5db1507"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/UINavigationManager/DirectionalMenuNavigated.cs",
+      "sha256": "b771702ad7aca6747b053a311816b3231bfa2bd4c6588b53dd207b8d69177ba2"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/UINavigationManager/ScrollRectNavigated.cs",
+      "sha256": "1df0ad2907dc37bd1970e608e772c154b6c017ab7a2870abfc2f113b987b5ea0"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/UINavigationManager/UINavigationManager.cs",
+      "sha256": "afb226fffe7abf77e3603405df8c39df546b83d3e9db36f4216aaf9078466c7c"
+    },
+    {
+      "path": "Source/Assets/Prefabs/NonVisual/UINavigationManager/UINavigationMarker/UINavigationMarker.cs",
+      "sha256": "1d3a8aaa7c877133dd5ddc2eb6c45e9eef89665fbf717e0312adee41da961c5a"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/BlueprintButtonStyle.cs",
+      "sha256": "d8e8924b84db82da9166aadf32d3fa94f33efaef5e8bf4c4dba8936545f863ae"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/ButtonController.cs",
+      "sha256": "34e3264abd4abcbe6ac9c1d11419c17e1bb454fa39a256262c1b196208314c7b"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/ButtonEffect.cs",
+      "sha256": "1674e11bade9845b8e245660884ee2c8871236229e176e8a250fe8123cfeb736"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/ButtonExposed.cs",
+      "sha256": "56ba708cd8248bf87fd2af2cc6cc5f75b60ab61323227762af0424754842e40c"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/ClickableImage.cs",
+      "sha256": "5c3b0a09bdc114d9fff8377e44116f1b451580f3253acef4cd0661e7e283fa48"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/DisplayEffect.cs",
+      "sha256": "dc52d79d912e51fbc7bc619c6889fa56ec6662bdea0d2c9794057063e4709d5c"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/FadingGroup.cs",
+      "sha256": "a91e8e7111d9d02cb5275586ae44ee87a8c250d868785f0077ec895947005151"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/InputPrompt.cs",
+      "sha256": "088f9d02fdd503aad7222948d989877829e777e2d4ab5ba26898374bd902d18a"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/InputPromptLibrary.cs",
+      "sha256": "8c2df6a9b62d17a964632c2c09508b1274bdf57a5808adb923bf5be348a6cbf9"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RectTransformScaler.cs",
+      "sha256": "98318f9578fc67414ffb3a8cf28aa276a39608e4035ddc402b1b92a288090178"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RouteLab/FallingUIElements.cs",
+      "sha256": "95594f1574b9e32e8170781606023ad0d41dfb7e90414aee2984500631556332"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RouteLab/HudStripLayout.cs",
+      "sha256": "896a1e859927ddf8e0df9d7238c46d4fcef8aed75dd4910b2b5f23442f32af25"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RouteLab/MachineConsoleMotion.cs",
+      "sha256": "994557c9825730c6572d61b3be7904ae93bc123ec85b091900d883d2d5308905"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RouteLab/MenuBackdropBlur.cs",
+      "sha256": "2412d7cf4affc5d5578f105d6c9b24658017290d081e8a65168b800b6d431638"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RouteLab/MenuBackdropBlurEffect.cs",
+      "sha256": "0337f7767a96d24299dcdb15c911d4981d64d29ce590c9fb185afdee7c5c8f4d"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RouteLab/NavigationFocusPulse.cs",
+      "sha256": "bf3fd8d6d8c974aa7387df849b66418c27bc672927a06615b6df5fa780f9d93d"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RouteLab/PcbCollectionCard.cs",
+      "sha256": "0ef54cb3fbe2d14264298653b325c51921003459b8925fa01ca203238b7723d1"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RouteLab/PcbDrawer.cs",
+      "sha256": "dd723693f62332fadfa9b8b59bd33b04c65c20d77fcc1528fd367c1bf3c3422d"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RouteLab/PcbLocationCard.cs",
+      "sha256": "51835f99771f14192104dc92ae61a349ee2d369808926c8c1da1b8984d0eabfb"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RouteLab/PcbModal.cs",
+      "sha256": "abb2fd0333bc4b6e68ee7a6a251cf5db92172b7439d3ad892dbd40d91c9c1d82"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RouteLab/PcbSettingsFader.cs",
+      "sha256": "b85d022da221cc23a7be7bc53abd75542e4abec01d7a50e6bda227fe55d48e36"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RouteLab/PcbSettingsSwitch.cs",
+      "sha256": "041c436d34b0e74f39ba004c45892ff37db940fee22bda768f28823ad9a25c97"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RouteLab/PcbTab.cs",
+      "sha256": "59aa71847dd1d639d9a9181992c7352e0685cd86adcccd6d793e7ef6d4f8a3d3"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/RouteLab/ResourceCounter.cs",
+      "sha256": "a5df848cf11a7cffde45996b67e51f20335c3bc4320d8e6374dd9eda7fcba82f"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/ScrollRect/ScrollRectController.cs",
+      "sha256": "17fd24073059e5a7fea74f96d5a890a1f3bc11054a3e3f87618264fc60a7ff06"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/ScrollRect/ScrollRectRow.cs",
+      "sha256": "6fa1168d34620d8b0b615063372997dfa56e96b58bb7e18a0401dda3d1d6624b"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/UI3DRender/UI3DRender.cs",
+      "sha256": "55536363497171cd03444ea77b17f7705f9702c0d4ece0d8bc0f7a9389d16d27"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/UI3DRender/UI3DStudioCamera.cs",
+      "sha256": "de87100bf10fb1f26a993c3f206380cfa9fa367bcfc662119351deefe568efc2"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/UI3DRender/UI3DStudioResolve.shader",
+      "sha256": "f9e1453c5d3caf4ad04499ea2b0251003823cd150b006ae3f2fcdce22114d42b"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIControls/UIEffect/UIEffect.cs",
+      "sha256": "21b2cfd08a9db2aaae6c9bc27e2856082d27bc4588a70f6faa090207c076eb3b"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/AchievementPanel/AchievementPanel.cs",
+      "sha256": "b22c72a30ce56e82af1ca1859f1ebcc065b98af2ef93612134ad8973404a5004"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/AchievementPanel/AchievementRow.cs",
+      "sha256": "177c8da1f2bd4325cc04e086918e2ac8505dc081193fdfcffd868ec0f1102322"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/AvatarModifyPanel/AvatarModifyPanel.cs",
+      "sha256": "04750c0b1f319be8f7ab21fe60e67f9e60052908073e388cac532813118b31b6"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/AvatarPickPanel/AvatarPickPanel.cs",
+      "sha256": "8c17ef38e9361bc84b30690b34b4f5617387708c778d4dcc95bfef62a203f408"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/BlockPanel/BlockPanel.cs",
+      "sha256": "97dd4aae37f51bfa2736e5100c966264c85719bdacd8e480e5d79f61ea49c8d3"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/BuyPanel/BuyPanel.cs",
+      "sha256": "8a2663c119a3f2abe7c4ce941a4fe5c0806126dd0182140ca2e02fd516ac7edc"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/CalendarBonusPanel/CalendarBonusDay.cs",
+      "sha256": "368fa467d2b27598147e32be589537fe00d433bfdcfdb508c9599a0e5f311c2d"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/CalendarBonusPanel/CalendarBonusPanel.cs",
+      "sha256": "c68817e035a8e148ef7630e7b3f241aa4a74788a0e022a82f6b179ec337dec8d"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/CelebrationPanel/CelebrationPanel.cs",
+      "sha256": "b96e6546e14d5092885d6b1dae0584043487716491825c6878ffc09af8be9e59"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/ChallengeHUDPanel/ChallengeHUDPanel.cs",
+      "sha256": "f745f603a71f1aefb9339f9553ebb06b62a8364582c0651fc5835583e6cb1beb"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/ChallengeHUDPanel/FruitCollector.cs",
+      "sha256": "1939ea9be30b10f29ec6de0d8e9156412721f2583da30a407c6f12572489a34a"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/DebugCanvas/DebugCanvas.cs",
+      "sha256": "e298a4b6b7605e168991dbafd034969830d193d0888c094d3f19a94ce9015c7f"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/ExceptionCanvas/ExceptionCanvas.cs",
+      "sha256": "03c0910289fc70c4583158a1f7a9040310e8c8782257b6bdda5c003a58f5248d"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/FlashPanel/FlashPanel.cs",
+      "sha256": "599edda5ed59c6c4b4be10ddf76c8dd63db7d5c40946ffbd0b25a40deb90d705"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/FloatingScorePanel/FloatingScorePanel.cs",
+      "sha256": "22915ce33e6a8595cc445b388981a55bd35e1e4e87a896d18e515878ebb75c41"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/GameOverPanel/GameOverPanel.cs",
+      "sha256": "62c7c4f93dbc2553d80176d8d81413db19926a49f94c8599f65c865a17bcb280"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/HUDPanel/HUDPanel.cs",
+      "sha256": "d9e39785f3dde1a12ea3f86132583a3d858acf0628004638dda0d64ab65afa8f"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/LevelPickPanel/LevelPickPanel.cs",
+      "sha256": "2607295e8a59d25215a67ed2dc42de62030784aa13ebaf85fc31e26b159f4c46"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/LoadingPanel/LoadingPanel.cs",
+      "sha256": "13461dad04e2e7a13dca950c3be9d130428cf2421abc0ccfe0e45f8d8f624dcb"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/OptionsPanel/LanguagePickRow.cs",
+      "sha256": "92eb88e90e86e19329879c7e5e1ac68a0dc6492818b5c484a898a29c5714f567"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/OptionsPanel/OptionsPanel.cs",
+      "sha256": "1b32df9c86d83884744b757a2d088b817ba127f74e80dbf39009f7f990d117d4"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/PanelController.cs",
+      "sha256": "d4880753b64bfeace8b370451f78db962c7af1283735d326d4b5e958d4406914"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/PausePanel/PausePanel.cs",
+      "sha256": "054ff15d820f9c52bf263e0e953ddfd2ecc82ff91a90b0724533f4bb3c3c0f16"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/RootLeftSidePanel/RootLeftSidePanel.cs",
+      "sha256": "03af0a72188854113671b65068a6351b9bce72dfb36b38aee74e4831650ddcee"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/RootPanel/RootPanel.cs",
+      "sha256": "75ce4f02991215ca68b009b6432cd9d84874c387dd5bd675235fd356bb0507c1"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/SplashPanel/SplashPanel.cs",
+      "sha256": "4c56ba29548f570a0b97c75ea80a3ff3b0c3ae9d4bab08d2bfd15a41f9d2f944"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/UpperPanel/UpperPanel.cs",
+      "sha256": "909c91091c603738a7140678803b59f58082b1d077f14938cceb165eca304d01"
+    },
+    {
+      "path": "Source/Assets/Prefabs/UIPanels/UpperPanelMenu/UpperPanelMenu.cs",
+      "sha256": "d922eddaadc2313886dd0062fa4ebfbbb48ab78d9a46ca5e7d8cbcbc2c35e288"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Face/EnemyFaceController.cs",
+      "sha256": "8b8cda1c10f42e1903fa5410e12e28eae0a3e00ef7907c4dbf2d7c0d328b5452"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Jumper/BaseJumper.cs",
+      "sha256": "8af2c0cce3ffa7c3c88832b58760b7fcdbaaaf4ead3daa5aab7cda86918b0880"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Jumper/Jumper_1/Jumper_1.cs",
+      "sha256": "8dc74cb4144856f05b503daa3ae38d2a74007b1c67c016cc4f82d6b0aaa1c157"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/MenuBackground/MenuBackdrop.cs",
+      "sha256": "4306d2e30d6ce069eeecf644ad41bcdb792dafb09f5d347f6b7f2c1da6ba089e"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/MenuBackground/MenuBackground.cs",
+      "sha256": "3e29f30692468a7b28653c6a8ba2444f13c670c759e538f09e582fd0776c5d35"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/MenuBackground/MenuProjectedShadow.cs",
+      "sha256": "fc52cf1bd832fa1f8af8ef2638f4bead0201d281c3e68df6466074b639de5b89"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Player/Animator/PlayerAnimator.cs",
+      "sha256": "3ea47337cc5598082497b9f04c63e9f38efb717f68da457cef31e914259eddff"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Player/JumpController.cs",
+      "sha256": "0befc2322cf19cb38f4247b3da218af952c22a50a407212201fe009ebe81d930"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Player/ObstacleAttackerReceiver.cs",
+      "sha256": "48b527188f9df81ae1cb418e0152102c2944eed18019297eb8ae4a0b017c8a01"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Player/PathFollower.cs",
+      "sha256": "7547999b6709e94cf837c32e082b8cdaafe85fc356ce95290a6284bc84a9d7aa"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Player/PlayerController.cs",
+      "sha256": "74912abef4909ed465577a2cf60d11a33e63c0f46cc635c0d3ff2f23fccf0f4e"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Player/VelocityRotator.cs",
+      "sha256": "a968ee61e462e26fff03f5f197c1b3340b2bf92552062f1365a45865f7c9e7d8"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Road/Path/Path.cs",
+      "sha256": "abff665fa10c09c5b0857ca76e8b423cf519111ff0b7e7bd3a8e37e724f9119d"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Road/Path/PathCollider.cs",
+      "sha256": "e9d2acf2e912fb2e6c02cab40c618ad89e71b2272ab6c8387085b562202745e7"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Road/Path/PathPrefab.cs",
+      "sha256": "190f9a3e598d6847a0bb5b8b686b700cb3e8ad346b2cbd48288fe04b129817a3"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Road/Road.cs",
+      "sha256": "67fc271844f79028abd049ccc5328e6eaa249990b0f56a610b881107ba58f7c4"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Road/RoadPrefab.cs",
+      "sha256": "5688b642f46e22c6e07042d3371582c41c5c61860fcf85033225b15bd05f57b2"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Sets/Common/SoundController/AmbientController.cs",
+      "sha256": "11262f343fbce9cc95e3c43de4fe54692d80fb700fe5cf8d9cfc16d6ca37f498"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Sets/Common/SoundController/SoundController.cs",
+      "sha256": "31f3c248474797f6f72ddce9bacc3d7149e069c0cb48fa4fd80e363aed31194a"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Sets/Home/Basement/Floors/_Start/StartSegmentBasement.cs",
+      "sha256": "03b3ab9ff8b4929d2ec7301f91fb199d3fb9275f5ccdb7a7b5ff6e2761c0d1ea"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Sets/Home/Garden/Floors/_Start/StartSegmentGarden.cs",
+      "sha256": "6a8e39dcaea633af2e250a4434013d4ea2a50bd85f9108a67a318c44e5afd7b9"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Sets/Home/LivingRoom/Floors/_O_3/AudioSourceAE.cs",
+      "sha256": "faf8da3a1d2a336725a98a9a0be32b79225d0bc082e4b9bbf78ccd55bca081d2"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Sets/Home/LivingRoom/Floors/_Start/StartSegmentLivingRoom.cs",
+      "sha256": "8d1cfbe75ad0df048c8b3199e02b987d3230801a1a3515f98e6dc1e9a1e694d9"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Sets/Home/LivingRoom/Obstacles/_Mine_0/EnemyAvatarController.cs",
+      "sha256": "e54cf46f97fadeaf5253bee413a551b7cba04bdd534418e5da7791e4e0b1fca5"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Sets/Home/LivingRoom/Obstacles/_Walking_4/EnemyAvatarControllerAE.cs",
+      "sha256": "a4f1ed944ec99b8a825d7a23faf4ce0be0d64185c35a7f5103965e20dde50301"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Sets/Home/LivingRoom/Obstacles/_Walking_4/EnemyAvatarControllersAE.cs",
+      "sha256": "a6a86d99cea3497fc0fb147656a75c9218cefc0e398a0b290d878da38129f6c0"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Sets/Menu/Avatars/_0/AvatarController.cs",
+      "sha256": "802358c390c56d8942c5d2afd4da39c67a210992c6b40378bffc5d4a831690c0"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Sets/Menu/Avatars/_0/AvatarDeathAE.cs",
+      "sha256": "815a529cf34fe3c9efdae52487fa1e530d8ca63146392e2f6e952394fd41a10a"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Sets/Menu/Avatars/_0/AvatarRunSound.cs",
+      "sha256": "35a25461e80e880fad470ec72580a62ec5f84012562c89cd26711c6e0e18497e"
+    },
+    {
+      "path": "Source/Assets/Prefabs/Visual/Sets/Menu/Items/_0/ItemController.cs",
+      "sha256": "a9a9437d7afbd87baf911026a91defaa7ac190032e017bbd4e606a309cd5bfff"
+    },
+    {
+      "path": "Source/Assets/Scripts/Animator/BalustradeLampAnimator.cs",
+      "sha256": "fba18ec8b0e547c59926a61e6963e5fb4506940d875fda6a56834b345d11ec56"
+    },
+    {
+      "path": "Source/Assets/Scripts/Animator/BaseAnimator.cs",
+      "sha256": "0f47c26717789b12ef62bd1858ea11a2eb551709ed0132c72aa7ab66bea705c8"
+    },
+    {
+      "path": "Source/Assets/Scripts/Animator/CCTVAnimator.cs",
+      "sha256": "2881289200006b6dc0ea353c803735c0095a7a0b1c058a8297fd02d429553e04"
+    },
+    {
+      "path": "Source/Assets/Scripts/Animator/ConveyorAnimator.cs",
+      "sha256": "19424d1b16ee00e38b632af52fc08960a0acfab2cb993917032a38323038a64c"
+    },
+    {
+      "path": "Source/Assets/Scripts/Animator/EyeBlinkAnimator.cs",
+      "sha256": "c42d2c785830b8d8b60b9d7320538d781bc30a4f4a24c5fa143814bd986b4e63"
+    },
+    {
+      "path": "Source/Assets/Scripts/Animator/FanAnimator.cs",
+      "sha256": "f21bf5b724788a9a1b23a290f9f25a6d7d64e7dc08d45adeaa7ea4656c86b94f"
+    },
+    {
+      "path": "Source/Assets/Scripts/Animator/JumpAnimator.cs",
+      "sha256": "0427f3ca9bb9473c8e2bcee19955f66e17ffa3309146402803a2942366a8ac01"
+    },
+    {
+      "path": "Source/Assets/Scripts/Animator/LEDBlinkAnimator.cs",
+      "sha256": "8b9492c7df1dea959cfd2dd98abc3220ba750ef15c7e41100946d8d6b620e8d5"
+    },
+    {
+      "path": "Source/Assets/Scripts/Animator/PointTravelAnimator.cs",
+      "sha256": "f31e3816ac1ed00fce031b54c1607879aa3e397c8e0d96505a2a641a3dc04dc7"
+    },
+    {
+      "path": "Source/Assets/Scripts/Animator/RevertAnimator.cs",
+      "sha256": "c30aff4837a32a80de86d869aaf4c35d6bf7581771c2445e6041b3a78281fa73"
+    },
+    {
+      "path": "Source/Assets/Scripts/Animator/ShakeAnimator.cs",
+      "sha256": "19762a1381fe4efb461334133e755916a31df01f3d1515b66b166679a8ee2433"
+    },
+    {
+      "path": "Source/Assets/Scripts/Animator/StrobeLightAnimator.cs",
+      "sha256": "7a99f12b23b45a66f0adc861b38dfd0a6bbe6e8cc8f85db05137f6fb13ce6b95"
+    },
+    {
+      "path": "Source/Assets/Scripts/CoroutineHolder.cs",
+      "sha256": "9bf195c0670ec25b4c5096ed90464c5c4fbddbc38a73f8659a0cdea439f6410a"
+    },
+    {
+      "path": "Source/Assets/Scripts/DamageController/AttackBox.cs",
+      "sha256": "a1c7cbf1a5a69ab2b85a13a417145cba447e325564077e9eada6dea340ff4c6b"
+    },
+    {
+      "path": "Source/Assets/Scripts/DamageController/DamageController.cs",
+      "sha256": "c4fa867b0f24a8b9ef15e1181d37828f7e4898a6abf606a578a0f4fd9f208ca8"
+    },
+    {
+      "path": "Source/Assets/Scripts/DamageController/Hitbox.cs",
+      "sha256": "08f77a196943198e6c640e3794c900c8d06ecaa3cf497f2f63c68daf616461a1"
+    },
+    {
+      "path": "Source/Assets/Scripts/Decoration/DecorationController.cs",
+      "sha256": "088fe24c791962ecc88ddc1d186ca3d2ff9ba3209924200eacfddce7ddc488ee"
+    },
+    {
+      "path": "Source/Assets/Scripts/Decoration/DistanceDecoration.cs",
+      "sha256": "719b92254c731914b6d619b9ded0d4dcc93ecaf3d6ff1871e2a5c270898d2d5b"
+    },
+    {
+      "path": "Source/Assets/Scripts/Interval.cs",
+      "sha256": "df7b71b678573413e109f8c3445c5455f5cd3e14ab6593b90be3208f2b873c0b"
+    },
+    {
+      "path": "Source/Assets/Scripts/MaskableGraphicsValidator/MaskableGraphicsValidator.cs",
+      "sha256": "76a88a1802cd4d72bfacf778b5efa8b1144ccef4ebb39bef59db003e5c7c0ece"
+    },
+    {
+      "path": "Source/Assets/Scripts/Multiton.cs",
+      "sha256": "90f6d6b1440287b4bcc4b02972324ddc790a0acf62a9358f74b7309bdeacaef7"
+    },
+    {
+      "path": "Source/Assets/Scripts/MultitonPersistent.cs",
+      "sha256": "d53874f4a525722cbbee35aa924083980046df7b2f5e7a2c62f9566be7394021"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/AnimatorObstacle.cs",
+      "sha256": "3e2a46f65ac4d16e07bdd4cd3645db1d95d2a24bfffda30b08d3f67296ec21b1"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/ColorObstacle.cs",
+      "sha256": "0eba7cc86f1f281d62502c6e96929800dab4f6d0b37674eab03af79e0ddf3626"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/ConveyorObstacle.cs",
+      "sha256": "d9277abb6357a9e4d0400f86b6b7593b47b26b1be3a501ff0d51a5c10e47f9d9"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/ISpeedSettableObstacle.cs",
+      "sha256": "ba78d6da8e1c0fd227a27d7357cee0594868806108d7d131e12b115edbc3a09f"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/MineMobileObstacle.cs",
+      "sha256": "20fd16846803d34b7282188f9429987780b7d22e846bfd533c07bcfeef01a541"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/MineObstacle.cs",
+      "sha256": "be018339b70170adcfcc8d7d793639d397626337ee3183a8771eddc06aa5510d"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/RailObstacle.cs",
+      "sha256": "5a288ed4addfb49f1e6ed3928f147227ce295c6a3e50537b7c206a213950d01b"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/RotationObstacle.cs",
+      "sha256": "9b2ce60dac3a5951c5674d4e1528183933421a7c025d4063ddfc09cb420df42d"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/SpeedCurveObstacle.cs",
+      "sha256": "5177b0e4d4d89798f8402515949c49787fe78bb0c3264159f89f8687953095d1"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/SpiderObstacle.cs",
+      "sha256": "d803f044b451e9ca31e5023be9740513dd5542e02392e618561f6e840fae1a7e"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/StaticObstacle.cs",
+      "sha256": "e796092b973f8c69de521be9aee36e6df9aaf24e32d25a1b20364f3ca1a9611c"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/SwitchController.cs",
+      "sha256": "afad41feeadbb7b61717beb8d56cdea24a210ee5ab0153dd0f890aac79f0a5c5"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/SwitchObstacle.cs",
+      "sha256": "6af3f08a091529cada5c1c8ae805165bfe584cd28853368b52b1610494bb7050"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/VariantObstacle.cs",
+      "sha256": "68f4fbb793a48ccf4c1974e21e9e3086daf16d514addf2cd5abdd7a98f78fa36"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/VariantPositionObstacle.cs",
+      "sha256": "a1f04d33cd14d188d4ab34cfe0cfaaffa7a923f21216070446ee1095db1b695e"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/VariantSpawnObstacle.cs",
+      "sha256": "c29cf28851134806104074fb8120588d0bd0b2bb910497e66e247bb2209a8150"
+    },
+    {
+      "path": "Source/Assets/Scripts/Obstacle/WalkingObstacle.cs",
+      "sha256": "197b05d23f45a875ee6fb18fd3d292bd4bc59cd55c7854b925ab47498a349e68"
+    },
+    {
+      "path": "Source/Assets/Scripts/ObstacleAttacker.cs",
+      "sha256": "ea38ce5c5e5f9ba1b5a9788eefe1a5ff944348652a486c617f9d2cde1eecf407"
+    },
+    {
+      "path": "Source/Assets/Scripts/OffsetList.cs",
+      "sha256": "ecbcae2bda65c2f3efc25e315bbc42565875e545c41748ffdb95a63daee10ac6"
+    },
+    {
+      "path": "Source/Assets/Scripts/PrefabBehaviour.cs",
+      "sha256": "7dc365d2ec24685fa6c532d0a9a3d48786d4c863a2393568e30c1924a57bcbf5"
+    },
+    {
+      "path": "Source/Assets/Scripts/Singleton.cs",
+      "sha256": "0fd88ed8ae9e5e8238c79341609c2d2b7e5a8a64ee1762bc74ff95064c65fd9c"
+    },
+    {
+      "path": "Source/Assets/Scripts/SingletonPersistent.cs",
+      "sha256": "42d551f1adcb958365c72eba6cd2b61168d729021f8326f626926e227deaef7c"
+    },
+    {
+      "path": "Source/Assets/Scripts/ToolBoxAccount.cs",
+      "sha256": "98c317a4f1eb3b381cd210907c55d0f606fdcc4d967a64fc8071802ab70d2595"
+    },
+    {
+      "path": "Source/Assets/Scripts/ToolBoxPath.cs",
+      "sha256": "72f1c1f379d702b0bf3e8d3cdfe854b659cafd01671df339513ac75f40a5ff9f"
+    },
+    {
+      "path": "Source/Assets/Scripts/ToolBoxUI.cs",
+      "sha256": "987724f0901e2f4a89e8a25879c3d3f46a3e1c7627dbb08afed64e1b28d79730"
+    },
+    {
+      "path": "Source/Assets/Scripts/Tuple.cs",
+      "sha256": "f32c670e0b1ce264f6b83ec9d69cd4a2119939eaa67663b0fd5d1c5347de5851"
+    },
+    {
+      "path": "Source/Assets/Scripts/Variant/BaseVariant.cs",
+      "sha256": "55dbb2f7ccb7730294d54a004b99f3ba54236bcffc38de34d855dc284a04b8db"
+    },
+    {
+      "path": "Source/Assets/Scripts/Variant/ColorVariant.cs",
+      "sha256": "f3dbb0f63748376f26c1957a78824207431aa361ab77d4f603179c72ad0de6fd"
+    },
+    {
+      "path": "Source/Assets/Scripts/Variant/PatternVariant.cs",
+      "sha256": "b9cb3b318e4872189c1ba20e4b6c9e61fcd3e984c1066248325a0f167d7559a6"
+    },
+    {
+      "path": "Source/Assets/Scripts/Variant/PositionVariant.cs",
+      "sha256": "0a68ccbdc5da2ebd1e863be7ebfd1099fc6154bf51bff1332d9eaa26b7c8f761"
+    },
+    {
+      "path": "Source/Assets/Scripts/Variant/RotationVariant.cs",
+      "sha256": "66fc88542d85ebef55493253c86a0337a12ae2d7d2d964c3e42b99fbdd1fd2c9"
+    },
+    {
+      "path": "Source/Assets/Scripts/Variant/ScaleVariant.cs",
+      "sha256": "0e7d608e5ded25974c86ad3bc31ef3fd3d96038ce7e0e8b98ee42a1a9d938eb6"
+    },
+    {
+      "path": "Source/Assets/Scripts/Variant/ShapeVariant.cs",
+      "sha256": "9fc465bf4dd3bd3eb389d9e03d85a87e235d9ec7317a00121afe1fbe61c1e16a"
+    },
+    {
+      "path": "Source/Assets/Scripts/Variant/VariantRoot.cs",
+      "sha256": "06ebcbdfa9e8614f8914f446c908097f32f39703083569e0c04d7976ee4fdec3"
+    }
+  ]
+}

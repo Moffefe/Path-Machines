@@ -1,0 +1,11 @@
+* text=auto
+*.cs text eol=lf diff=csharp
+*.md text eol=lf
+*.json text eol=lf
+*.shader text eol=lf
+*.cginc text eol=lf
+*.hlsl text eol=lf
+*.png binary
+*.jpg binary
+Media/** linguist-documentation
+Source/** -text
