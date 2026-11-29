@@ -5,3 +5,6 @@ Desktop.ini
 .idea/
 *.user
 *.tmp
+__pycache__/
+*.py[cod]
+.venv/
