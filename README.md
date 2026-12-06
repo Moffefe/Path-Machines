@@ -36,19 +36,23 @@ Guide a customizable machine through gardens, basements and living rooms. Avoid 
 
 ## Gallery
 
-<details>
-<summary>Playable machines — all 14 avatars</summary>
+### Playable machines
 
 ![SPRINGY TV, IRON, LAMP RADIO, DOUBLE DRYER, HAIRGATOR, FANCOPTER, ANTIQUE RADIO](Media/Showcase/avatars-01.jpg)
+
+<details>
+<summary>More machines — 14 in total</summary>
 
 ![CLOCK RADIO, ROUND FRIDGE, ANTIQUE BULB, BULB, FLUORESCENT BULB, LED BULB, STEALTH BULB](Media/Showcase/avatars-02.jpg)
 
 </details>
 
-<details>
-<summary>Enemies — 24 models</summary>
+### Enemies
 
 ![MECHANICAL SPIDER, MECHANICAL RAT, DISTILLER BOT, WORM BOT, GUARD DOG, METAL PIGEON, MOWER BOT, TRACKED SNAIL](Media/Showcase/enemies-01.jpg)
+
+<details>
+<summary>More enemies — 24 in total</summary>
 
 ![CUTTER BOT, CLEANER BOT, HAZMAT BOT, SCRUBBER BOT, SAW WALKER, TOASTER BOT, PATROL BOT, CARGO BOT](Media/Showcase/enemies-02.jpg)
 
@@ -56,12 +60,14 @@ Guide a customizable machine through gardens, basements and living rooms. Avoid 
 
 </details>
 
-<details>
-<summary>Upgrades & customization — 20 examples</summary>
-
-13 hats and 6 glasses shown on 13 different playable machines, plus a stamina module.
+### Upgrades & customization
 
 ![LUNAR WIZARD on SPRINGY TV, COOK HAT on IRON, VIKING on HAIRGATOR, CYLINDER on ANTIQUE RADIO, NIGHT GOOGLES on ROUND FRIDGE](Media/Showcase/upgrades-01.jpg)
+
+<details>
+<summary>More upgrades — 20 examples in total</summary>
+
+13 hats and 6 glasses shown on 13 different playable machines, plus a stamina module.
 
 ![RED OCTOPUS on LAMP RADIO, WINTER HAT on FANCOPTER, AQUARIUM HAT on CLOCK RADIO, GOOD CYBORG on SPRINGY TV, HUNGRY PLANT on LED BULB](Media/Showcase/upgrades-02.jpg)
 
@@ -69,9 +75,9 @@ Guide a customizable machine through gardens, basements and living rooms. Avoid 
 
 ![YELLOW RUBBER DUCK on FLUORESCENT BULB, RAINBOW UMBRELLA on STEALTH BULB, SUPERHERO on LAMP RADIO, HYPNOSIS on ROUND FRIDGE, STAMINA +3](Media/Showcase/upgrades-04.jpg)
 
-[Names and model order](Media/Showcase/CATALOG.md)
-
 </details>
+
+[Names and model order](Media/Showcase/CATALOG.md)
 
 ## Code
 
