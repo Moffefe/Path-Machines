@@ -25,7 +25,7 @@ Some UI artwork was AI-generated. The 3D Assets collections are identified by th
 
 Fonts include Press Start 2P, Noto Sans CJK and a segment-display font. Input prompt artwork comes from Kenney Input Prompts. Music and audio credits include Snabisch, Juhani Junkala and ZapSplat.
 
-Screenshots are unretouched captures from the game. Models, textures, fonts and audio are not distributed here.
+Screenshots are unretouched captures from the game. The showcase gallery uses Unity renders with AI-assisted presentation edits. Models, textures, fonts and audio are not distributed here.
 
 ## Rights
 

@@ -1,0 +1,48 @@
+# Gallery index
+
+Models are listed left to right, top row first. Each wearable is shown on its named avatar. The stamina module is shown separately.
+
+## avatars-01.jpg
+
+- Top row: SPRINGY TV; IRON; LAMP RADIO; DOUBLE DRYER.
+- Bottom row: HAIRGATOR; FANCOPTER; ANTIQUE RADIO.
+
+## avatars-02.jpg
+
+- Top row: CLOCK RADIO; ROUND FRIDGE; ANTIQUE BULB; BULB.
+- Bottom row: FLUORESCENT BULB; LED BULB; STEALTH BULB.
+
+## enemies-01.jpg
+
+- Top row: MECHANICAL SPIDER; MECHANICAL RAT; DISTILLER BOT; WORM BOT.
+- Bottom row: GUARD DOG; METAL PIGEON; MOWER BOT; TRACKED SNAIL.
+
+## enemies-02.jpg
+
+- Top row: CUTTER BOT; CLEANER BOT; HAZMAT BOT; SCRUBBER BOT.
+- Bottom row: SAW WALKER; TOASTER BOT; PATROL BOT; CARGO BOT.
+
+## enemies-03.jpg
+
+- Top row: GARDEN MINE; HAZARD MINE; SPIKED MINE; ANTENNA MINE.
+- Bottom row: TWIN-LENS MINE; SPIKED CRAWLER; ARMORED CRAWLER; TWO-WHEEL SCOUT.
+
+## upgrades-01.jpg
+
+- Top row: LUNAR WIZARD on SPRINGY TV; COOK HAT on IRON; VIKING on HAIRGATOR.
+- Bottom row: CYLINDER on ANTIQUE RADIO; NIGHT GOOGLES on ROUND FRIDGE.
+
+## upgrades-02.jpg
+
+- Top row: RED OCTOPUS on LAMP RADIO; WINTER HAT on FANCOPTER; AQUARIUM HAT on CLOCK RADIO.
+- Bottom row: GOOD CYBORG on SPRINGY TV; HUNGRY PLANT on LED BULB.
+
+## upgrades-03.jpg
+
+- Top row: PUMPKIN on ROUND FRIDGE; ALBINO SPIDER on ANTIQUE BULB; ROTOR HAT on BULB.
+- Bottom row: STEAMPUNK on LAMP RADIO; PIXEL on ANTIQUE RADIO.
+
+## upgrades-04.jpg
+
+- Top row: YELLOW RUBBER DUCK on FLUORESCENT BULB; RAINBOW UMBRELLA on STEALTH BULB; SUPERHERO on LAMP RADIO.
+- Bottom row: HYPNOSIS on ROUND FRIDGE; STAMINA +3.
