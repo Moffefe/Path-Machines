@@ -97,6 +97,6 @@ The game's original gameplay, UI, rendering and editor code is in [Source/Assets
 
 Built-in Render Pipeline, Addressables, Input System, Localization, uGUI/TextMesh Pro, SOAP, Lean Pool, DOTween and Beautify.
 
-Developed by [Moffefe](https://github.com/Moffefe). The game is in active development.
+The game is in active development.
 
 [Contributing](CONTRIBUTING.md) · [Credits](CREDITS.md) · [License](LICENSE)

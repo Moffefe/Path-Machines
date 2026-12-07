@@ -2,8 +2,6 @@
 
 [Path Machines](README.md)
 
-Game development and original code by [Moffefe](https://github.com/Moffefe).
-
 ## Technology
 
 | Technology | Use |
